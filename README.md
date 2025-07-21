@@ -270,6 +270,7 @@ MIT License - See [LICENSE](LICENSE) for details.
   <img width="380" height="200" src="https://glama.ai/mcp/servers/@zellerhaus/batchdata-mcp-real-estate/badge" />
 </a>
 
+[![MCP Badge](https://lobehub.com/badge/mcp-full/zellerhaus-batchdata-mcp-real-estate)](https://lobehub.com/mcp/zellerhaus-batchdata-mcp-real-estate)
 ---
 
 **Real Estate professionals and developers**: This MCP server enables Claude to access comprehensive property data, perform address verification, and conduct advanced property searches directly through natural language queries.
