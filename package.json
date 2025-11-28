@@ -1,8 +1,12 @@
 {
-  "name": "batchdata-mcp-server",
+  "name": "@iflow-mcp/batchdata-mcp-server",
   "version": "1.0.0",
+  "type": "module",
   "description": "Model Context Protocol (MCP) server for BatchData.io property and address APIs",
   "main": "batchdata_mcp_server.js",
+  "bin": {
+    "batchdata-mcp-server": "batchdata_mcp_server.js"
+  },
   "repository": {
     "type": "git",
     "url": "https://github.com/zellerhaus/batchdata-mcp-real-estate.git"
